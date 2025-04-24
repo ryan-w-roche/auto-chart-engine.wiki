@@ -56,7 +56,8 @@ The two technologies newly mastered during development were the Mido library and
 ![ACE Pipeline](https://github.com/user-attachments/assets/793f03fc-b016-4081-be1a-0d81fcc4950b)
 1. Extracts only the drum channel from any MIDI file (collecting absolute timestamps, filtering channel 9 events and tempo/meta messages, then rewriting them into a new MIDI).
 2. Maps each drum note number into Clone Hero lanes and cymbals, converts MIDI ticks → chart ticks (with tempo changes as sync events), builds the plain-text .chart sections (song metadata, sync track, events, expert drums).
-3. Saves all files to designated AWS S3 buckets
+3. Saves all files to designated AWS S3 buckets:<br>
+![S3_Bucket](https://github.com/user-attachments/assets/d397abb5-c886-4b2f-8511-eda39e270b21)
 4. Converts the MIDI file back into a .ogg file
 5. Builds the output folder with `notes.chart` and `song.ogg` that can be directly input into Clone Hero
 
